@@ -1,0 +1,7 @@
+{
+  "name": "knowsis",
+  "description": "Knowsis pipelines as Agent Skills: every fact cites its source, an independent second check flags what the sources do not support, and nothing is published before a person reviews the flags.",
+  "version": "0.1.0",
+  "author": { "name": "Punnawit Wasinrat" },
+  "homepage": "https://knowsis.vercel.app"
+}

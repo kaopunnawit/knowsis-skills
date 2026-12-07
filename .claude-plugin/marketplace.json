@@ -1,0 +1,12 @@
+{
+  "name": "knowsis-skills",
+  "description": "Agent Skills that turn lectures, handouts and past papers into checked study material",
+  "owner": { "name": "Punnawit Wasinrat" },
+  "plugins": [
+    {
+      "name": "knowsis",
+      "source": "./plugins/knowsis",
+      "description": "Handouts, tutoring decks, lecture reviews, case presentations, Anki cards, spot trainers, study games and a blind fact-check"
+    }
+  ]
+}
